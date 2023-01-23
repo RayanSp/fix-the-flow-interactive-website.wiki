@@ -41,6 +41,11 @@ Confirmpage:
 
 Ik moet hem alleen nog een beetje stylen, maar het moeilijkste gedeelte met javascipt is al gelukt. 
 
+Javascript:
+
+<img width="941" alt="Schermafbeelding 2023-01-23 om 11 20 01" src="https://user-images.githubusercontent.com/112861069/214015238-674e80da-a269-44fe-804c-2e8e9212cf25.png">
+
+
 
 
 ## Testen
