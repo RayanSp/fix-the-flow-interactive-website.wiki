@@ -14,5 +14,17 @@ Het maken van de page-slide was niet erg moeilijk, hiervoor gebruikte ik keyfram
 ## Integreren
 Vervolgens heb ik mijn website online gezet en een linkje geplaatst in deze repo. Daarnaast heb ik ook issues aangezet zodat ik op vrijdag feedback kon krijgen. 
 
+Hieronder is de feedback te zien van de opdrachtgevers van vinimini. Ik ben bezig geweest met het verwerken van deze feedback. Ik heb eerst de confirmpage gemaakt, hier worden alle antwoorden getoond die zijn ingevuld bij de test. Verder ga ik nog 2 vragen weghalen bij het aanmaken van een account, maar dit is niet echt een uitdaging. 
+
+![Foto 23-01-2023 10 42 56](https://user-images.githubusercontent.com/112861069/214009314-fa1e6b01-7ce9-4132-b4b7-6fa3fc8a8f5c.jpg)
+
+Confirmpage:
+
+<img width="444" alt="Schermafbeelding 2023-01-23 om 10 52 15" src="https://user-images.githubusercontent.com/112861069/214009843-6206aeeb-38a5-4dd5-8c89-e6d0e20e9e58.png">
+
+Ik moet hem alleen nog een beetje stylen, maar het moeilijkste gedeelte met javascipt is al gelukt. 
+
+
+
 ## Testen
 Om te kijken of alles goed ging heb ik de live-server extensie gebruikt in VSC. Na een aantal aanpassingen keek ik weer of alles klopte. 
