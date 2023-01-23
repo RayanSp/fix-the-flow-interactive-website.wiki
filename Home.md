@@ -6,6 +6,11 @@ Nadat wij de opdracht hadden gekregen om een intereactie te verwerken in onze we
 ## Ontwerpen
 Tijdens het ontwerpen had ik meerdere ideeën, ik wist nog niet precies wat voor interactie ik moest maken. Eerst dacht ik aan een pop-up, dat leek mij uiteindelijk niet zo mooi. Daarna dacht ik aan een page-slide. Na elke vraag moest er een nieuwe vraag in-sliden. Hiervan heb ik een wireflow gemaakt, zie; https://github.com/RayanSp/fix-the-flow-wireflow
 
+Hier nog een wat kleiner en simpeler ontwerp van de interactie:
+
+![Foto 23-01-2023 10 44 54](https://user-images.githubusercontent.com/112861069/214010100-3e8b09d0-0f39-46ee-85b1-5c75d45e436f.jpg)
+
+
 ## Bouwen
 Toen met ik begonnen met bouwen, dit ging niet zo soepel. Eerst was moest ik de test maken, voor elke vraag gebruikte ik een DIV. Als je op de button 'volgende' drukte, moest er een nieuwe DIV tevoorschijn komen en de andere moest niet meer zichtbaar zijn. Op zich was hier genoeg over te vinden op het internet, maar het toepassen op mijn code was wat moeilijker. Uiteindelijk lukte het, nu de page-slide nog. 
 
